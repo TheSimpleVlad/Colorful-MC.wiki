@@ -1,1 +1,0 @@
-Colorful MC Wiki on Github
